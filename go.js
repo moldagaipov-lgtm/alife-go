@@ -1,7 +1,7 @@
 // ALIFE — страница-переход на Kaspi со счётчиком источника.
 // Настройки: впишите коды, когда создадите их (пустая строка = выключено).
 var CONFIG = {
-  goatcounter: "",   // код из goatcounter.com, напр. "alife" (для https://alife.goatcounter.com)
+  goatcounter: "alife",   // код из goatcounter.com, напр. "alife" (для https://alife.goatcounter.com)
   tiktokPixel: "",   // ID пикселя TikTok (Ads Manager → Assets → Events)
   metaPixel: "",     // ID пикселя Meta (Events Manager)
   products: {
