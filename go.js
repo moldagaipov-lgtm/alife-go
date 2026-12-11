@@ -6,7 +6,7 @@ var CONFIG = {
   metaPixel: "",     // ID пикселя Meta (Events Manager)
   products: {
     ovosh:    { name: "Электрическая овощерезка", kaspi: "https://kaspi.kz/shop/p/elektricheskaja-ovoscherezka-alife-store-ak-1604-chernyi-seryi-163416854/" },
-    portpled: { name: "Портплед",                 kaspi: "" }
+    portpled: { name: "Портплед",                 kaspi: "https://kaspi.kz/shop/p/portpled-alife-store-ksa759-natural-naja-kozha-40-l-132667357/" }
   }
 };
 
